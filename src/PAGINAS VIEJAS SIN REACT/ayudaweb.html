@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayuda - Horizonte Libre Vuelos</title>
+  <link rel="stylesheet" href="css.css">
+
+</head>
+<body>
+  <header>
+    <h1> Horizonte Libre Vuelos</h1>
+    <nav class="menu">
+      <ul>
+        <a href="destinosweb.html">DESTINOS</a>
+        <a href="ayudaweb.html" class="active">AYUDA</a>
+        <a href="faqweb.html">FAQ</a>
+        <a href="crearweb.html">CREAR</a>
+      </ul>
+    </nav>
+  </header>
+  <hr>
+
+  <main class="contenedor">
+    <h2>Ayuda</h2>
+
+    <h2>Contacto</h2>
+    <form>
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre...">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Tu correo...">
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" rows="4" placeholder="Escribí tu mensaje aquí..."></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+   <div class="support">
+  <h2> Soporte</h2>
+  <ul class="support-list">
+    <li onclick="toggleInfo('cambios')">
+      <span class="item-title">Cambios y cancelaciones</span>
+      <div id="info-cambios" class="info-box">
+        <p>Podés modificar o cancelar tu vuelo hasta 48 horas antes de la salida...</p>
+      </div>
+    </li>
+
+    <li onclick="toggleInfo('reembolsos')">
+      <span class="item-title">Reembolsos</span>
+      <div id="info-reembolsos" class="info-box">
+        <p>Los reembolsos se procesan dentro de los 5 a 10 días hábiles...</p>
+      </div>
+    </li>
+
+    <li onclick="toggleInfo('pago')">
+      <span class="item-title">Cómo pagar</span>
+      <div id="info-pago" class="info-box">
+        <p>Aceptamos tarjetas Visa, Mastercard y transferencias bancarias...</p>
+      </div>
+    </li>
+  </ul>
+
+  
+  <p class="horario">Horario de atención: Lunes a Viernes de 9 a 18 hs (Argentina)</p>
+</div>
+ 
+
+
+  <button
+    onclick="window.open('https://wa.me/5493511234567?text=Hola%20Horizonte%20Libre%2C%20quisiera%20hacer%20una%20consulta.', '_blank')"
+    style="
+      background:linear-gradient(135deg, #25D366, #128C7E);
+      color:#fff;
+      border:none;
+      border-radius:14px;
+      padding:12px 18px;
+      font-weight:700;
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      box-shadow:0 6px 18px rgba(37, 211, 102, 0.25);
+      transition:transform .15s ease, box-shadow .15s ease;
+    "
+    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 24px rgba(37, 211, 102, 0.35)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 6px 18px rgba(37, 211, 102, 0.25)'">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" style="width:22px; height:22px;">
+    WhatsApp
+  </button>
+
+  
+  <button
+    onclick="window.location.href='mailto:soporte@horizontelibre.com.ar?subject=Consulta%20de%20soporte&body=Hola%20Horizonte%20Libre%2C%20necesito%20ayuda%20con...'"
+    style="
+      background:linear-gradient(135deg, #ea4335, #a94442);
+      color:#fff;
+      border:none;
+      border-radius:14px;
+      padding:12px 18px;
+      font-weight:700;
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      box-shadow:0 6px 18px rgba(234, 67, 53, 0.25);
+      transition:transform .15s ease, box-shadow .15s ease;
+    "
+    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 24px rgba(234, 67, 53, 0.35)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 6px 18px rgba(234, 67, 53, 0.25)'">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail" style="width:22px; height:22px;">
+    Gmail
+  </button>
+
+</div>
+
+<p class="muted" style="margin-top:10px;">Horario de atención: Lunes a Viernes de 9 a 18 hs (Argentina)</p>
+
+
+</div>
+
+<p class="muted" style="margin-top:10px;">Horario de atención: Lunes a Viernes de 9 a 18 hs (Argentina)</p>
+
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Horizonte Libre Vuelos</p>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+

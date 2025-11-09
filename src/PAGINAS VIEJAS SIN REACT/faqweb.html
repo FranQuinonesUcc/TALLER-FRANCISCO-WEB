@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ | Horizonte Libre Vuelos</title>
+  <link rel="stylesheet" href="css.css">
+
+  
+</head>
+
+<body>
+ 
+ 
+ <header>
+<h1>Horizonte Libre Vuelos</h1>
+ <nav class="menu">
+      <ul>
+        <a href="destinosweb.html">DESTINOS</a>
+        <a href="ayudaweb.html" class="active">AYUDA</a>
+        <a href="faqweb.html">FAQ</a>
+        <a href="crearweb.html">CREAR</a>
+      </ul>
+    </nav>
+</header>
+  
+
+  
+  <main class="container">
+    <h1> Preguntas frecuentes</h1>
+
+    <div class="faq">
+
+      <div class="faq-item">
+        <div class="faq-question">
+          ¿Cómo puedo cambiar mi vuelo?
+          <span class="faq-icon">＋</span>
+        </div>
+        <div class="faq-answer">
+          Podés cambiar la fecha desde tu cuenta o contactando soporte.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          ¿Qué métodos de pago aceptan?
+          <span class="faq-icon">＋</span>
+        </div>
+        <div class="faq-answer">
+          Aceptamos tarjetas, transferencias y billeteras virtuales.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          ¿Qué pasa si pierdo mi vuelo?
+          <span class="faq-icon">＋</span>
+        </div>
+        <div class="faq-answer">
+          Dependerá de la aerolínea. Podés comunicarte con soporte.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          ¿Cómo solicito un reembolso?
+          <span class="faq-icon">＋</span>
+        </div>
+        <div class="faq-answer">
+          Ingresá a <b>Mis viajes → Detalle → Solicitar reembolso</b> o comunicate con soporte.
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+ 
+  <footer>
+    <div class="container">© <span id="y"></span> Horizonte Libre Vuelos</div>
+  </footer>
+
+  <script>
+    
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    
+    const items = document.querySelectorAll('.faq-item');
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        
+        items.forEach(i => i !== item && i.classList.remove('active'));
+       
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
